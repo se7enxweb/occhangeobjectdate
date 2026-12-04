@@ -11,7 +11,7 @@ class occhangeobjectdateInfo
     public static function info()
     {
         return array( 'Name' => "occhangeobjectdate",
-                      'Version' => "2.1.1",
+                      'Version' => "2.1.2",
                       'Official status' => "Approved",
                       'Copyright' => "Copyright (C) OpencontentCoop; Copyright (C) 2026 7x",
                       'License' => "as stated by the original authors",

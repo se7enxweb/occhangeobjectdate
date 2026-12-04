@@ -1,6 +1,6 @@
 {
-    "name": "opencontent/occhangeobjectdate-ls",
-    "description": "Opencontent Change Object Date",
+    "name": "se7enxweb/occhangeobjectdate",
+    "description": "Lets Exponential administrators change the publication and modification dates of content objects.",
     "type": "exponential-extension",
     "authors": [        
         {
